@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="auth-container">
+      <h2>Create Account</h2>
+      <p id="signupError" class="error-msg" style="display: none"></p>
+
+      <form id="signupForm">
+        <input type="text" id="name" placeholder="Full Name" />
+        <input type="email" id="email" placeholder="Email" />
+        <input type="password" id="password" placeholder="Password" />
+
+        <select id="gender">
+          <option value="">Select Gender</option>
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+        </select>
+
+        <input type="text" id="city" placeholder="City" />
+        <input type="text" id="country" placeholder="Country" />
+        <input type="date" id="date" />
+        <input type="tel" id="tel" placeholder="Phone Number" />
+
+        <button type="submit">Sign Up</button>
+      </form>
+<br>
+      <p>Already have an account? <a href="index.html">Login</a></p>
+    </div>
+
+    <script src="auth.js"></script>
+    <script>
+      document
+        .getElementById("signupForm")
+        .addEventListener("submit", handleSignup);
+    </script>
+  </body>
+</html>

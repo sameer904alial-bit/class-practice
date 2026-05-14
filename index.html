@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <aside style="height: 14rem; width: 14rem;"><img src="./assets/facebbok login page.webp"></aside>
+    <div class="auth-container">
+      <h2>Welcome Back</h2>
+      <p id="loginError" class="error-msg" style="display: none"></p>
+
+      <form id="loginForm">
+        <input type="email" id="loginEmail" placeholder="Email" />
+        <input type="password" id="loginPassword" placeholder="Password" />
+        <button type="submit">Login</button>
+      </form>
+      <br>
+      <p>No account? <a href="signuppage.html">Sign Up</a></p>
+      <script src="auth.js"></script>
+
+      <script>
+        document
+          .getElementById("loginForm")
+          .addEventListener("submit", handleLogin);
+      </script>
+    </div>
+  </body>
+</html>
